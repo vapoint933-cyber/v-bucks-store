@@ -8,13 +8,12 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-model Product {
+model Order {
   id        String   @id @default(cuid())
-  name      String
+  productId String
   amount    Int
   price     Int
-  image     String   @default("")
-  active    Boolean  @default(true)
+  status    String   @default("pending")
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
