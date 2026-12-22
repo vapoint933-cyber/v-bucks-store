@@ -1,0 +1,1 @@
+export default {content:["./index.html","./src/**/*.{js,ts,jsx,tsx}"],theme:{extend:{fontFamily:{display:["Arial","sans-serif"]},boxShadow:{glow:"0 0 35px rgba(89,91,255,.25)"}}},plugins:[]};
